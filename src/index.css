@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neutral-50: #FAFAFA;
+  --color-neutral-100: #F5F5F5;
+  --color-neutral-200: #EEEEEE;
+  --color-neutral-400: #999999;
+  --color-neutral-700: #444444;
+  --color-primary: #1A1A1A;
+  --color-secondary: #D4AF37;
+  /* Gold */
+  --color-accent: #E5DCD3;
+  --font-sans: "Inter", "Nunito Sans", sans-serif;
+  --font-serif: "Playfair Display", serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    font-weight: 300;
+    background-color: white;
+    color: var(--color-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    letter-spacing: 0.03em;
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-serif);
+    font-weight: 300;
+    /* Extra light for high luxury */
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+}
+
+.nav-link {
+  @apply text-[10px] uppercase tracking-[0.3em] font-semibold transition-all duration-700 ease-in-out;
+}
+
+.section-title {
+  @apply text-4xl md:text-6xl font-serif text-center mb-20 tracking-tighter;
+}
+
+/* Custom scrollbar for premium look */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d1d1d1;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-secondary);
+}
